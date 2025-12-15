@@ -1,0 +1,288 @@
+@import url('https://fonts.googleapis.com/css2?family=Luckiest+Guy&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+}
+/* .video{
+  min-width: 100%;
+  min-height: 100vh;
+  display: block;
+} */
+.video{
+  position: absolute;
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  z-index: 1;
+}
+.bt01{
+  z-index: 10;
+  position: absolute;
+  background-image: url(img/bt01.png);
+  left: 50%;
+  transform : translateX(-50%);
+  width: 283px;
+  height: 57px;
+  bottom: 30%;
+  filter: drop-shadow(5px 5px 5px rgb(0,0,0,0.3));
+}
+.bt_txt{
+  font-family: "Nunito", sans-serif;
+  font-size: 24px;
+  color: white;
+  font-weight: 800;
+  padding-left: 56px;
+  padding-top: 12px;
+  filter: drop-shadow(5px 5px 5px rgb(0,0,0,0.1));
+  
+}
+.font01{
+  font-family: "Luckiest Guy";
+}
+
+.font02{
+  font-family: "Nunito", sans-serif;
+}
+.wrap01{
+    width: 100%;
+    height: 2438px;
+    background-image: url(img/bg01.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.tit01{
+    /* border: 1px solid red; */
+    text-align: center;
+    padding-top: 83px;
+    font-size: 0px;
+}
+.a_box{
+    width: 388px;
+    height: 247px;
+    background-color: rgb(147, 190, 255, 0.6);
+    margin: 0 auto;
+    margin-top: 56px;
+    border-radius: 20px;
+    font-size: 0px;
+}
+.txt01{
+  font-family: "Luckiest Guy";
+  font-size: 36px;
+  color: white;
+  padding-top: 10px;
+  text-align: center;
+}
+.txt02{
+  font-family: "Nunito", sans-serif;
+  font-size: 13px;
+  color: white;
+  padding-top: 41px;
+  text-align: center;
+  font-weight: 600;
+  line-height: 18px;
+}
+.txt03{
+  font-family: "Nunito", sans-serif;
+  font-size: 12px;
+  color: white;
+  padding-top: 32px;
+  text-align: center;
+  font-weight: 400;
+  line-height: 16px;
+}
+.img01{
+  width: 386.5px;
+  height: 310px;
+  margin: 0 auto;
+  padding-top: 30px;
+  font-size: 0px;
+}
+.b_box{
+  width: 333px;
+  height: 281px;
+  margin-top: 30px;
+}
+.img02{
+  position: absolute;
+  padding-left: 276px;
+  z-index: 100;
+  font-size: 0px;
+}
+.tb01{
+  width: 333px;
+  height: 281px;
+  background-color:  rgb(147, 190, 255, 0.6);
+  margin-left: 10px;
+  border-radius: 20px;
+  z-index: 10;
+}
+.txt04{
+  font-family: "Luckiest Guy";
+  font-size: 36px;
+  color: white;
+  padding-top: 17px;
+  padding-left: 12px;
+  line-height: 36px;
+}
+.txt05{
+  font-family: "Nunito", sans-serif;
+  font-size: 12px;
+  color: white;
+  padding-top: 23px;
+  padding-left: 12px;
+  font-weight: 400;
+  line-height: 15px;
+}
+.c_box{
+  width: 100%;
+  height: 300px;  
+  padding-top: 60px;
+  font-size: 0px;
+}
+.img03{
+  position: absolute;
+  z-index: 10;
+  padding-top: 41px;
+  font-size: 0px;
+}
+.tb02{
+  position: absolute;
+  width: px;
+  height: 281px;
+  background-color: rgb(147, 190, 255, 0.6);
+  border-radius: 20px;
+  margin-left: 85px;
+  font-size: 0px;
+}
+.txt06{
+  font-family: "Luckiest Guy";
+  font-size: 36px;
+  color: white;
+  padding-top: 10px;
+  padding-left: 39px;
+}
+.txt07{
+  font-family: "Nunito", sans-serif;
+  font-size: 13px;
+  color: white;
+  font-weight: 600;
+  padding-left: 39px;
+  padding-top: 10px;
+  line-height: 15px;
+}
+.txt08{
+ font-family: "Nunito", sans-serif;
+  font-size: 12px;
+  color: white;
+  font-weight: 400;
+  padding-left: 39px;
+  padding-top: 10px;
+  line-height: 15px;
+}
+.txt09{
+  font-family: "Nunito", sans-serif;
+  font-size: 12px;
+  color: white;
+  font-weight: 400;
+  padding-left: 92px;
+  padding-top: 27px;
+  line-height: 15px;
+}
+.d_box{
+  margin-top: 27px;
+  font-size: 0px;
+}
+.img04{
+  padding-left: 57px;
+  font-size: 0px;
+}
+.tb03{
+  position: absolute;
+  top: 1820px;
+  width: 357px;
+  z-index: 10;
+  padding-left: 36px;
+}
+.txt10{
+  font-family: "Luckiest Guy";
+  position: absolute;
+  font-size: 36px;
+  color: white;
+  padding-left: 90px;
+}
+.txt11{
+  font-family: "Nunito", sans-serif;
+  font-size: 13px;
+  color: white;
+  font-weight: 700;
+  text-align: center;
+  padding-top: 55px;
+}
+.txt12{
+  font-family: "Nunito", sans-serif;
+  font-size: 12px;
+  color: white;
+  font-weight: 400;
+  line-height: 15px;
+  padding-top: 13px;
+  padding-left: 8px;
+}
+.d_box1{
+  width: 377px;
+  height: 313px;
+  background-color: #93BEFF;
+  opacity: 60%;
+  border-radius: 20px;
+  z-index: 1;
+  margin-left: 26px;
+}
+.e_box{
+  position: absolute;
+  top: 2169px;
+  width: 430px;
+  z-index: 10;
+}
+.txt13{
+  font-family: "Luckiest Guy";
+  font-size: 36px;
+  color: white;
+  text-align: center;
+}
+.img5{
+  float: left;
+  padding-top: 35px;
+  padding-left: 27px;
+}
+.o_box{
+  width: 430px;
+  height: 286px;
+  background-color: #93BEFF;
+  opacity: 60%;
+  z-index: 1;
+  border-radius: 20px;
+  margin-top: 35px;
+}
+.wrap02{
+    width: 430px;
+    height: 380px;
+    background-image: url(img/bg02.png);
+}
+.img05{
+  padding-top: 89px;
+  padding-left: 27px;
+}
+.img6{
+  margin-top: 27px;
+}
+.e_box1{
+  float: right;
+  padding-top: 10px;
+  padding-right: 41px;
+}
